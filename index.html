@@ -1,45 +1,402 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jonathan Lukassen | Software, Systems &amp; Automation Engineer</title>
-<meta name="description" content="Jonathan Lukassen, Houston-based software and automation engineer. Industrial control, computer vision, Linux infrastructure, cloud systems and independent Android development.">
-<link rel="canonical" href="https://jonlukassen.com/">
-<meta property="og:title" content="Jonathan Lukassen | Software, Systems &amp; Automation Engineer">
-<meta property="og:description" content="Software, industrial automation, Linux infrastructure and independent Android development.">
-<meta property="og:type" content="website"><meta property="og:url" content="https://jonlukassen.com/">
-<meta name="theme-color" content="#151313">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jon Lukassen — Software &amp; Automation Engineer</title>
+<meta name="description" content="Jon Lukassen — software, industrial automation, Linux infrastructure and independent Android projects.">
+<meta property="og:title" content="Jon Lukassen — Software &amp; Automation Engineer">
+<meta property="og:description" content="Industrial automation, infrastructure and independent Android projects.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jonlukassen.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--ink:#112b35;--muted:#465b61;--paper:#f5f6f1;--white:#fff;--line:#d5ded9;--accent:#126653;--dark:#102e37;--light:#d8e6df;--max:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible{outline:3px solid #b8771b;outline-offset:4px}button{font:inherit;cursor:pointer}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.15;letter-spacing:-.035em}h1{font-size:clamp(3rem,7vw,6.3rem);font-weight:750}h2{font-size:clamp(2rem,4vw,3.5rem)}h3{font-size:1.3rem}p{color:var(--muted)}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.skip{position:absolute;left:1rem;top:-5rem;padding:10px;background:white;z-index:9}.skip:focus{top:1rem}.nav{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px;flex-wrap:wrap}.brand{font-weight:800;text-decoration:none;color:var(--ink);letter-spacing:-.04em;font-size:1.2rem}.nav nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.nav nav a{font-size:.88rem;font-weight:650;color:var(--ink);text-decoration:none}.nav nav a:hover{text-decoration:underline}.hero{background:var(--dark);color:white;padding:78px 0 62px}.hero-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,.8fr);gap:60px;align-items:end}.eyebrow{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:750;color:var(--accent);margin-bottom:16px}.hero .eyebrow{color:#9fdbc5}.hero .role{font-size:clamp(1.2rem,2.5vw,1.75rem);color:#c4e0d6;font-weight:550;margin:15px 0 20px}.hero .lede{font-size:1.1rem;color:#e0ebe8;max-width:65ch}.hero .lede+.lede{margin-top:14px;font-size:1rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;text-decoration:none;border:1px solid var(--accent);border-radius:5px;padding:11px 17px;font-weight:700;background:var(--accent);color:white;font-size:.9rem}.btn.alt{background:transparent;color:var(--accent)}.hero .btn{background:#d8efe4;color:#123b31;border-color:#d8efe4}.hero .btn.alt{background:transparent;color:white;border-color:#9abbb2}.btn:hover{filter:brightness(.93)}.hero-aside{border-top:1px solid #54726e;padding-top:22px}.hero-aside p{color:#c4e0d6}.hero-aside strong{display:block;color:white;margin-bottom:5px;font-size:1.1rem}.hero-aside div+div{margin-top:20px}.proof{border-bottom:1px solid var(--line);background:var(--white)}.proof .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:25px 0}.proof div{padding:5px 25px;border-left:1px solid var(--line)}.proof div:first-child{border:0;padding-left:0}.proof strong{display:block;font-size:1.65rem;letter-spacing:-.05em;color:var(--accent)}.proof p{font-size:.88rem}.section{padding:70px 0;border-bottom:1px solid var(--line)}.section-head{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:34px}.section-head p{max-width:55ch}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.panel{background:white;border:1px solid var(--line);padding:26px;border-radius:7px;display:flex;flex-direction:column;gap:11px}.panel .eyebrow{margin:0}.panel .stack{margin-top:auto;padding-top:12px;font-size:.8rem;font-weight:650;color:var(--accent);border-top:1px solid var(--line)}.job{display:grid;grid-template-columns:175px 1fr;gap:24px;padding:25px 0;border-top:1px solid var(--line)}.job:first-of-type{border-top:0}.when{font-size:.85rem;font-weight:650;color:var(--accent)}.org{font-size:1rem;font-weight:600;margin:6px 0 9px}.job ul{margin:0;padding-left:20px;color:var(--muted)}.job li+li{margin-top:5px}.skillgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.skillgrid h3{font-size:1.05rem}.skillgrid p{font-size:.92rem}.studio{background:#e6ede7}.studio .panel{background:#f9fbf8}.note{font-size:.86rem;margin-top:22px;max-width:85ch}.contact-layout{display:flex;justify-content:space-between;gap:30px;align-items:center;flex-wrap:wrap}footer{padding:24px 0;color:var(--muted);font-size:.82rem}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.print-only{display:none}
-@media(max-width:780px){.nav .wrap{padding:12px 0;min-height:0;gap:8px}.nav nav{gap:12px}.hero{padding:50px 0 40px}.hero-grid,.section-head{grid-template-columns:1fr;gap:22px}.hero-aside{display:grid;grid-template-columns:1fr 1fr;gap:18px}.hero-aside div+div{margin:0}.skillgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.section{padding:48px 0}.job{grid-template-columns:1fr;gap:6px}.proof div{padding:0 12px}.proof strong{font-size:1.4rem}.proof p{font-size:.78rem}html{scroll-padding-top:120px}}
-@media(max-width:480px){.wrap{width:calc(100% - 32px)}.nav nav a{font-size:.78rem}.grid,.skillgrid,.hero-aside{grid-template-columns:1fr}.panel{padding:20px}.proof .wrap{grid-template-columns:1fr;gap:14px}.proof div{border-left:0;padding:0}.proof div+div{border-top:1px solid var(--line);padding-top:10px}.hero h1{font-size:3rem;overflow-wrap:anywhere}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{@page{margin:13mm}body{background:white;color:black;font:10pt/1.4 Arial,sans-serif}.wrap{width:100%;max-width:none}.nav,.actions,.proof,.studio,#contact,footer,.skip,.note,.hero-aside{display:none!important}.hero,.section{padding:12px 0;background:white;border:0;color:black}.hero-grid,.section-head{display:block}.hero h1{font-size:25pt}.hero .role,.hero .lede,.eyebrow,.hero .eyebrow,.when,.panel .stack,p,.job ul{color:black!important}.hero .role{font-size:13pt;margin:4px 0}.hero .eyebrow{display:none}.section-head{margin-bottom:7px}.section-head p{display:none}h2{font-size:16pt}h3{font-size:11pt}.job{grid-template-columns:125px 1fr;padding:8px 0;gap:10px;break-inside:avoid}.job li+li{margin-top:2px}.org{margin:3px 0}.grid,.skillgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.panel{border:0;padding:4px 0;gap:3px;break-inside:avoid}.panel .stack{border:0;padding:0}.print-only{display:block;font-size:10pt;margin:6px 0}.panel .eyebrow{font-size:8pt}a{color:black;text-decoration:none}}
+  :root{
+    --bg:#14181d;
+    --panel:#1b2129;
+    --panel-edge:#2a323d;
+    --ink:#e9e5da;
+    --ink-dim:#9aa5b1;
+    --steel:#7c8a99;
+    --amber:#ff8989;
+    --amber-dim:rgba(255,137,137,.12);
+    --ok:#5cb878;
+    --mono:'IBM Plex Mono',ui-monospace,monospace;
+    --sans:'IBM Plex Sans',system-ui,sans-serif;
+    --display:'Archivo',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:100px}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--amber);text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:2px}
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px}
 
-/* Red and charcoal: screen-only; printed résumé remains black on white. */
-@media screen{
-:root{color-scheme:dark;--ink:#f4f1f1;--muted:#c5bebe;--paper:#151313;--white:#201d1d;--line:#493a3a;--accent:#ff8989;--dark:#0c0b0b;--light:#e9dada}
-body{background:#151313;color:#f4f1f1}a{color:#ff8989}a:focus-visible,button:focus-visible{outline:3px solid #ffb4b4;outline-offset:4px}
-.nav{background:#151313;border-color:#493a3a}.nav .brand{color:#f4f1f1}.nav nav a:hover,.nav nav a[aria-current="page"]{color:#ff8989}
-.hero{background:#0c0b0b;border-bottom:2px solid #bd343e;color:#fff}.hero .eyebrow{color:#ff8989}.hero .role,.hero-aside p{color:#e6b7b7}.hero .lede,.hero p{color:#d8cece}.hero-aside{border-color:#694345}
-.btn,.hero .btn,.links a:first-child,button{background:#a92c37;border-color:#a92c37;color:#fff}.btn.alt,.hero .btn.alt{background:transparent;border-color:#b86a70;color:#ffb4b4}.btn:hover,.links a:first-child:hover,button:hover{background:#8f242e;filter:none}.btn.alt:hover,.hero .btn.alt:hover{background:#332020;color:#fff}
-.panel,.details div,.outcome,.workflow li{background:#201d1d;border-color:#493a3a}.studio,.workflow,.release-note{background:#24191a}.studio .panel{background:#211d1e}.workflow li{border-color:#60464a}.skip{background:#201d1d;color:#ffb4b4}.release-note{border-left-color:#ff8989}.links a{border-color:#b86a70}.proof{background:#201d1d}
-}
+  /* ---------- top status bar ---------- */
+  .statusbar{
+    font-family:var(--mono);font-size:12px;letter-spacing:.06em;
+    border-bottom:1px solid var(--panel-edge);
+    display:flex;justify-content:space-between;align-items:center;
+    padding:12px 24px;color:var(--ink-dim);
+    position:sticky;top:0;background:rgba(20,24,29,.92);backdrop-filter:blur(6px);z-index:10;
+  }
+  .statusbar .sys{display:flex;align-items:center;gap:8px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px rgba(92,184,120,.7)}
+  @media (prefers-reduced-motion: no-preference){
+    .dot{animation:pulse 2.4s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+  }
+  .statusbar nav{display:flex;gap:20px}
+  .statusbar nav a{color:var(--ink-dim)}
+  .statusbar nav a:hover{color:var(--amber);text-decoration:none}
+
+  /* ---------- hero / annunciator panel ---------- */
+  header.hero{padding:88px 0 64px}
+  .eyebrow{
+    font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--amber);margin-bottom:18px;
+  }
+  h1{
+    font-family:var(--display);font-weight:800;
+    font-size:clamp(44px,7.5vw,76px);
+    line-height:1.02;letter-spacing:-.02em;
+    margin-bottom:20px;
+  }
+  .hero p.lede{max-width:56ch;color:var(--ink-dim);font-size:19px;margin-bottom:40px}
+  .hero p.lede strong{color:var(--ink);font-weight:600}
+
+  .annunciator{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+    background:var(--panel-edge);border:1px solid var(--panel-edge);border-radius:8px;overflow:hidden;
+  }
+  .annunciator .cell{background:var(--panel);padding:16px 18px}
+  .cell .k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--steel);margin-bottom:6px}
+  .cell .v{font-family:var(--mono);font-size:14px;color:var(--ink)}
+  .cell .v .ok{color:var(--ok)}
+  @media(max-width:640px){.annunciator{grid-template-columns:1fr 1fr}.annunciator .cell:last-child{grid-column:1/-1}}
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0;border-top:1px solid var(--panel-edge)}
+  h2{
+    font-family:var(--display);font-weight:700;font-size:15px;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--steel);
+    margin-bottom:36px;display:flex;align-items:center;gap:14px;
+  }
+  h2::after{content:"";flex:1;height:1px;background:var(--panel-edge)}
+
+  /* ---------- projects ---------- */
+  .projects{display:grid;gap:20px}
+  .project{
+    background:var(--panel);border:1px solid var(--panel-edge);border-radius:10px;
+    padding:28px;transition:border-color .2s ease;
+  }
+  .project:hover{border-color:var(--amber)}
+  .project .tag{
+    display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--amber);background:var(--amber-dim);border-radius:4px;padding:3px 8px;margin-bottom:14px;
+  }
+  .project h3{font-family:var(--display);font-weight:700;font-size:24px;letter-spacing:-.01em;margin-bottom:10px}
+  .project p{color:var(--ink-dim);margin-bottom:14px;max-width:64ch}
+  .project .stack{font-family:var(--mono);font-size:12px;color:var(--steel)}
+  .project .links{margin-top:14px;font-family:var(--mono);font-size:13px;display:flex;gap:18px}
+
+  /* ---------- experience timeline ---------- */
+  .job{
+    display:grid;grid-template-columns:170px 1fr;gap:28px;
+    padding:26px 0;border-bottom:1px solid var(--panel-edge);
+  }
+  .job:last-child{border-bottom:none}
+  .job .when{font-family:var(--mono);font-size:13px;color:var(--steel);padding-top:4px}
+  .job h3{font-family:var(--display);font-weight:700;font-size:19px;margin-bottom:2px}
+  .job .org{font-family:var(--mono);font-size:13px;color:var(--amber);margin-bottom:10px}
+  .job ul{list-style:none;color:var(--ink-dim)}
+  .job li{padding-left:18px;position:relative;margin-bottom:6px}
+  .job li::before{content:"›";position:absolute;left:0;color:var(--steel)}
+  @media(max-width:640px){.job{grid-template-columns:1fr;gap:6px}}
+
+  /* ---------- skills ---------- */
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+  .skillgroup{background:var(--panel);border:1px solid var(--panel-edge);border-radius:10px;padding:22px}
+  .skillgroup .k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:12px}
+  .skillgroup ul{list-style:none;color:var(--ink-dim);font-size:15px}
+  .skillgroup li{margin-bottom:5px}
+
+  /* ---------- contact ---------- */
+  .contact{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+  .btn{
+    font-family:var(--mono);font-size:14px;letter-spacing:.04em;
+    border:1px solid var(--amber);color:var(--amber);border-radius:6px;
+    padding:12px 22px;display:inline-block;transition:background .2s,color .2s;
+  }
+  .btn:hover{background:var(--amber);color:var(--bg);text-decoration:none}
+  .btn.ghost{border-color:var(--panel-edge);color:var(--ink-dim)}
+  .btn.ghost:hover{background:var(--panel);color:var(--ink)}
+
+  footer{
+    border-top:1px solid var(--panel-edge);
+    padding:28px 0 40px;font-family:var(--mono);font-size:12px;color:var(--steel);
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+  }
+
+  /* ---------- load-in ---------- */
+  @media (prefers-reduced-motion: no-preference){
+    .fade{opacity:0;transform:translateY(10px);animation:rise .6s ease forwards}
+    .fade.d1{animation-delay:.08s}.fade.d2{animation-delay:.16s}.fade.d3{animation-delay:.26s}
+    @keyframes rise{to{opacity:1;transform:none}}
+  }
+  /* Preserve the original layout on smaller screens. */
+  .project .links{flex-wrap:wrap}
+  @media(max-width:640px){.statusbar{flex-wrap:wrap;gap:8px;padding:10px 16px}.statusbar nav{gap:14px;flex-wrap:wrap}.statusbar .sys{font-size:10px}.wrap{padding:0 16px}.project{padding:20px}header.hero{padding:56px 0 40px}section{padding:44px 0}.annunciator .cell{min-width:0}.cell .v{overflow-wrap:anywhere}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="nav"><div class="wrap"><a class="brand" href="/">Jon Lukassen</a><nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="/engineering.html">Engineering</a><a href="#skills">Skills</a><a href="/software.html">Software</a><a href="/resume.html">Résumé</a><a href="#contact">Contact</a></nav></div></header>
-<main id="main">
-<section class="hero" aria-labelledby="name"><div class="wrap hero-grid"><div><p class="eyebrow">Engineer / Houston, Texas</p><h1 id="name">Jonathan Lukassen</h1><p class="role">Software, Systems &amp; Automation Engineer</p><p class="lede">I build software, automate machines, and work with the systems behind them. I like trying new things and always having a project to learn from.</p><p class="lede">My background spans Linux, cloud infrastructure, industrial automation, computer vision and Android. This site grew out of one I built by hand with Django.</p><p class="print-only">Houston, TX · jonlukassen@gmail.com · jonlukassen.com · linkedin.com/in/jonathan-lukassen-3a232396</p><div class="actions"><a class="btn" href="#experience">Explore experience</a><a class="btn alt" href="/resume.html">View résumé</a><a class="btn alt" href="mailto:jonlukassen@gmail.com">Contact me</a></div></div><aside class="hero-aside" aria-label="Professional profile"><div><p class="eyebrow">Current work</p><strong>Amerapex Services Group</strong><p>Industrial software &amp; automation · Since 2026</p></div><div><p class="eyebrow">Independent development</p><strong>Yooshastan Studios</strong><p>Android applications, networking and technical tooling</p></div></aside></div></section>
-<div class="proof"><div class="wrap"><div><strong>30+ servers</strong><p>Production security deployment automated</p></div><div><strong>97%</strong><p>First-call resolution at Wells Fargo</p></div><div><strong>2017–present</strong><p>Career spanning software, systems and support</p></div></div></div>
-<section class="section" id="experience"><div class="wrap"><div class="section-head"><div><p class="eyebrow">01 / Career</p><h2>Professional experience</h2></div><p>From enterprise infrastructure and cloud support to software development for industrial systems.</p></div><article class="job"><div class="when">May 2026 – Present</div><div><h3>Software &amp; Automation Engineer</h3><p class="org">Amerapex Services Group LLC</p><ul><li>Develop C++/Arduino machine-control software for industrial equipment, including motion control, feedback, safety logic and recipe-driven operation.</li><li>Build Python/OpenCV applications for optical recognition and automated heat-exchanger tube counting.</li><li>Configure Raspberry Pi systems, camera integrations and network connectivity for distributed industrial workflows.</li></ul></div></article><article class="job"><div class="when">Jan – Apr 2026</div><div><h3>IT Support Technician</h3><p class="org">CL Support Services</p><ul><li>Supported endpoint, identity, business application and infrastructure operations across Windows, Apple and Linux.</li><li>Worked with Intune, ConnectWise, Active Directory and Microsoft 365; automated device audits, inventory reconciliation and administrative tasks with Python and PowerShell.</li></ul></div></article><article class="job"><div class="when">Jul 2023 – Jul 2025</div><div><h3>System Administrator III</h3><p class="org">The Reynolds and Reynolds Company</p><ul><li>Directed production Linux deployments, upgrades, refreshes and decommissions across CentOS and Rocky Linux environments.</li><li>Built Ansible automation to remove Carbon Black and deploy SentinelOne across 30+ production servers.</li><li>Performed Tenable vulnerability assessments and remediation; configured centralized VMware/Linux monitoring using rsyslog and SOS log servers.</li><li>Led a voice-product migration and documented infrastructure changes, procedures and operational knowledge.</li></ul></div></article><article class="job"><div class="when">Nov 2020 – Apr 2022</div><div><h3>Private Cloud Support Engineer</h3><p class="org">Alvaria</p><ul><li>Supported AWS and Azure infrastructure, including EC2, S3 and Linux; investigated application, network and hardware incidents.</li><li>Used Datadog and Sumo Logic for monitoring and troubleshooting; documented incidents in JIRA and Salesforce.</li><li>Wrote and debugged SQL queries to support customer data and API workflows.</li></ul></div></article><article class="job"><div class="when">Jun 2019 – Oct 2020</div><div><h3>Assistant Manager</h3><p class="org">Mount Juliet Cafe</p><ul><li>Developed and supported web applications with WordPress, JavaScript, CSS and HTML5 while coordinating daily operations and digital promotions.</li></ul></div></article><article class="job"><div class="when">Nov 2018 – May 2019</div><div><h3>Software Developer</h3><p class="org">ECPI University</p><ul><li>Built an interactive Tello Drone API game with VB and Node.js for prospective-student demonstrations; served as technical lead and founding member of the Drone Club.</li></ul></div></article><article class="job"><div class="when">Oct 2017 – Oct 2018</div><div><h3>Application Support — Corporate / Lending</h3><p class="org">Wells Fargo (via Apex Systems)</p><ul><li>Provided remote application, hardware and network support; achieved 97% first-call resolution, seven points above the team goal.</li></ul></div></article></div></section>
-<section class="section" id="projects"><div class="wrap"><div class="section-head"><div><p class="eyebrow">02 / Selected engineering work</p><h2>Things I’ve built</h2></div><p>A few projects from work, from machine control to Linux automation.</p></div><div class="grid"><article class="panel"><p class="eyebrow">01 / Industrial computer vision</p><h3>Heat-exchanger tube recognition</h3><p>Developed Python/OpenCV tooling to identify and count tubes from field imagery, supporting industrial inspection and machine workflows.</p><p class="stack">Python / OpenCV / Raspberry Pi</p><a href="/engineering.html#vision">Read case study →</a></article><article class="panel"><p class="eyebrow">02 / Embedded automation</p><h3>Machine control &amp; recipe generation</h3><p>Developed C++/Arduino controls for motion, feedback and automated operation, alongside Python tooling that converts diagram geometry into machine-ready recipes.</p><p class="stack">C++ / Arduino / Python / PyMuPDF / CSV</p><a href="/engineering.html#machine-control">Read case study →</a></article><article class="panel"><p class="eyebrow">03 / Infrastructure automation</p><h3>Production endpoint security deployment</h3><p>Automated Carbon Black removal and SentinelOne deployment across 30+ production Linux servers using Ansible.</p><p class="stack">Ansible / Linux / Git / SentinelOne</p><a href="/engineering.html#security-automation">Read case study →</a></article><article class="panel"><p class="eyebrow">04 / Engineering tooling</p><h3>Build pipelines &amp; operational utilities</h3><p>Created a CI pipeline for tube-counting software and built audit, inventory and infrastructure utilities to reduce repetitive manual work.</p><p class="stack">Python / Bash / PowerShell / GitHub Actions</p><a href="/engineering.html#engineering-tooling">Read case study →</a></article></div><div class="actions"><a class="btn" href="/engineering.html">Explore all five engineering case studies</a></div></div></section>
-<section class="section" id="skills"><div class="wrap"><div class="section-head"><div><p class="eyebrow">03 / Technical toolkit</p><h2>Skills &amp; technologies</h2></div><p>Tools I’ve worked with, at work and on my own projects.</p></div><div class="skillgrid"><article class="panel"><h3>Software &amp; automation</h3><p>Python · C++ · Arduino · Bash · PowerShell · SQL · Django · Ansible</p></article><article class="panel"><h3>Systems &amp; cloud</h3><p>Linux · Fedora · RHEL · CentOS · Rocky Linux · Windows Server · AWS · Azure · VMware/vCenter</p></article><article class="panel"><h3>Networking &amp; reliability</h3><p>Tailscale · Wireshark · Zabbix · Datadog · Sumo Logic · rsyslog · GitHub Actions</p></article><article class="panel"><h3>Security &amp; endpoint management</h3><p>Tenable · SentinelOne · Carbon Black · Intune · ConnectWise · vulnerability remediation</p></article><article class="panel"><h3>Computer vision &amp; embedded systems</h3><p>OpenCV · Raspberry Pi · optical recognition · camera systems · industrial machine control</p></article><article class="panel"><h3>Mobile development</h3><p>Android · Java · Kotlin · Gradle · media playback · networking and privacy</p></article></div></div></section>
-<section class="section studio" id="studio"><div class="wrap"><div class="section-head"><div><p class="eyebrow">04 / Independent software</p><h2>Yooshastan Studios</h2></div><p>I’m building Android tools that work together to solve everyday problems, from self-hosted music to messaging and network control.</p></div><div class="grid"><article class="panel"><p class="eyebrow">Android audio application</p><h3>Moka Music Player</h3><p>Lossless audio, native DSP and self-hosted Navidrome streaming. Private VPN access is in preview.</p><a href="/software.html#moka">Explore technical work →</a></article><article class="panel"><p class="eyebrow">Android messaging client</p><h3>Ultgram</h3><p>Unofficial Telegram client with MTProto/SOCKS5 proxy controls, translation, themes and media tools.</p><a href="/software.html#ultgram">Explore technical work →</a></article><article class="panel"><p class="eyebrow">In development</p><h3>Wonhee VPN</h3><p>Upcoming WireGuard VPN for separate internet and home-network routes, encrypted DNS and filtering.</p><a href="/software.html#wonhee">Explore technical work →</a></article><article class="panel"><p class="eyebrow">Experimental tooling</p><h3>Audio Path Inspector</h3><p>Read-only Android audio routing and hardware diagnostics.</p><a href="/software.html#inspector">Explore technical work →</a></article></div><div class="actions"><a class="btn" href="/software.html">Explore the ecosystem</a><a class="btn alt" href="https://yooshastan.com/">Visit studio &amp; projects</a><a class="btn alt" href="https://en.uptodown.com/developer/jlukassen">Browse Uptodown releases</a></div><p class="note">Visit the studio for current releases and development status.</p></div></section>
-<section class="section" id="education"><div class="wrap"><p class="eyebrow">05 / Education</p><h2>ECPI University</h2><p class="org">Mobile Development / Software Development · Richmond, VA · 2017–2020</p></div></section>
-<section class="section" id="contact"><div class="wrap contact-layout"><div><p class="eyebrow">06 / Contact</p><h2>Get in touch</h2><p>Houston, Texas · Professional and technical inquiries</p></div><div class="actions"><a class="btn" href="mailto:jonlukassen@gmail.com">Email</a><a class="btn alt" href="https://www.linkedin.com/in/jonathan-lukassen-3a232396/">LinkedIn</a><a class="btn alt" href="https://github.com/yooshastan">GitHub</a><a class="btn alt" href="/resume.html">View résumé</a></div></div></section>
-</main><footer><div class="wrap"><span>© 2026 Jonathan Lukassen</span><span>Houston, TX · Always learning, always building</span><a href="https://kpopalypsenow.com/">Independent creative work</a></div></footer>
-</body></html>
+
+<div class="statusbar">
+  <div class="sys"><span class="dot" aria-hidden="true"></span>JONLUKASSEN.COM &nbsp;·&nbsp; ALL SYSTEMS OPERATIONAL</div>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+
+<main class="wrap" id="main">
+
+<header class="hero">
+  <p class="eyebrow fade">Industrial Automation · Computer Vision · Infrastructure</p>
+  <h1 class="fade d1">Jon Lukassen</h1>
+  <p class="lede fade d2">I build software that runs machines. <strong>Programmer at Amerapex</strong> developing computer-vision and Arduino motion-control systems, backed by years of <strong>sysadmin and cloud infrastructure</strong> experience. I like trying new things and always having a project to learn from.</p>
+  <div class="annunciator fade d3" role="list">
+    <div class="cell" role="listitem"><div class="k">Status</div><div class="v"><span class="ok">●</span> Open to opportunities</div></div>
+    <div class="cell" role="listitem"><div class="k">Current role</div><div class="v">Hydroblast Programmer · Amerapex</div></div>
+    <div class="cell" role="listitem"><div class="k">Base</div><div class="v">Houston, TX</div></div>
+  </div>
+</header>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <article class="project">
+      <span class="tag">Computer Vision</span>
+      <h3>tube-counter</h3>
+      <p>A Python application that counts heat-exchanger tubes from field photos and generates machine recipes automatically. Detects tube openings with OpenCV and flags low-confidence results for technician review.</p>
+      <div class="stack">Python · OpenCV · Flask · GitHub Actions CI</div>
+      <div class="links"><a href="https://github.com/yooshastan">→ GitHub</a></div>
+    </article>
+
+    <article class="project">
+      <span class="tag">Hardware Automation</span>
+      <h3>Automated tube-cleaning machine</h3>
+      <p>Arduino-based control system for an automated heat-exchanger tube-cleaning rig. Executes recipes generated by tube-counter, with serial logging and diagnostics for troubleshooting runs in the field.</p>
+      <div class="stack">Arduino · C++ · Serial diagnostics · Python tooling</div>
+    </article>
+
+    <article class="project">
+      <span class="tag">Infrastructure</span>
+      <h3>Remote tooling server</h3>
+      <p>Self-hosted Flask services on Windows with reliable boot-time startup, reachable from anywhere over a Tailscale mesh VPN — no ports exposed to the public internet.</p>
+      <div class="stack">Flask · Windows services · Tailscale</div>
+    </article>
+
+    <article class="project">
+      <span class="tag">Android Applications</span>
+      <h3>Yooshastan Studios</h3>
+      <p>My independent Android projects solve everyday problems, from accessing my own music to controlling how my phone connects. Each app stands on its own, with the goal of working together where it makes sense.</p>
+      <div class="links"><a href="https://yooshastan.com/">→ Studio</a><a href="https://en.uptodown.com/developer/jlukassen">→ Downloads</a></div>
+    </article>
+
+    <article class="project">
+      <span class="tag">Android Audio · Beta</span>
+      <h3>Moka Music Player</h3>
+      <p>Lossless music playback with native DSP, headphone tuning and self-hosted Navidrome/Subsonic streaming. Private HTTP access is in preview and requires a compatible Android VPN route; HTTPS is also supported.</p>
+      <div class="stack">Kotlin · C++ · Android Audio · DSP · Navidrome</div>
+      <div class="links"><a href="https://github.com/yooshastan/MokaMusicPlayer">→ GitHub</a><a href="https://moka-music-player.en.uptodown.com/android">→ Uptodown</a></div>
+    </article>
+
+    <article class="project">
+      <span class="tag">Android Audio Diagnostics · In Development</span>
+      <h3>Audio Path Inspector</h3>
+      <p>A read-only Android audio inspection tool for understanding reported routes, device capabilities, AudioFlinger/ALSA diagnostics, and vendor configuration. Built with optional Shizuku access, searchable hardware information, snapshot comparisons, and root-assisted Tinymix inventory; still an early source project, not a validated audio analyzer.</p>
+      <div class="stack">Kotlin · Jetpack Compose · Android Audio APIs · Shizuku · ALSA</div>
+      <div class="links"><a href="https://github.com/yooshastan/AudioPathInspector" target="_blank" rel="noopener noreferrer">→ Source on GitHub</a><a href="https://yooshastan.com/#projects" target="_blank" rel="noopener noreferrer">→ Studio projects</a></div>
+    </article>
+
+    <article class="project">
+      <span class="tag">Android Messaging · Beta</span>
+      <h3>Ultgram</h3>
+      <p>An unofficial Telegram client with MTProto/SOCKS5 proxy profiles, scoped strict proxy controls, translation, themes and media-download tools. Built on open-source Telegram/Mercurygram code.</p>
+      <div class="stack">Android · Java · Gradle · Telegram API · CI</div>
+      <div class="links"><a href="https://github.com/yooshastan/yooshastan-ultmessenger">→ GitHub</a><a href="https://yooshastan-ult-messenger-foss.en.uptodown.com/android">→ Uptodown</a></div>
+    </article>
+
+    <article class="project">
+      <span class="tag">Android Networking · In Development</span>
+      <h3>Wonhee VPN</h3>
+      <p>A WireGuard VPN project exploring separate internet and home-network tunnels, per-app routing, encrypted DNS and filtering. The goal is to access private services like Navidrome while keeping control of internet traffic. Full interoperability is still being tested.</p>
+      <div class="stack">Android · Kotlin · WireGuard · DNS · Routing</div>
+      <div class="links"><a href="https://github.com/yooshastan/Wonhee-Proxy">→ GitHub</a><a href="https://yooshastan.com/wonhee-proxy/">→ Project</a></div>
+    </article>
+
+    <article class="project">
+      <span class="tag">Music &amp; Culture</span>
+      <h3>KPOPALYPSE NOW</h3>
+      <p>An independent home for K-pop commentary, fan culture, and creative writing, with a bold editorial identity.</p>
+      <div class="stack">K-pop · Writing · Web Design</div>
+      <div class="links"><a href="https://kpopalypsenow.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit KPOPALYPSE NOW">→ Visit kpopalypsenow.com</a></div>
+    </article>
+
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="when">May 2026 — Present</div>
+    <div>
+      <h3>Hydroblast Programmer</h3>
+      <div class="org">Amerapex Services Group · Houston, TX</div>
+      <ul>
+        <li>Built a Python computer-vision application that detects and counts heat-exchanger tube openings, replacing manual counting</li>
+        <li>Programmed Arduino motion-control systems in C++ — safety logic, fault monitoring, automated sequences, and configurable tube-pattern recipes</li>
+        <li>Deployed Raspberry Pi edge devices with camera integration and secure remote access over a private Tailscale network</li>
+        <li>Managed source code and CI with Git and GitHub Actions across multiple machine configurations</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">Jan 2026 — Apr 2026</div>
+    <div>
+      <h3>IT Support Technician</h3>
+      <div class="org">CL Support Services · Houston, TX</div>
+      <ul>
+        <li>Administered Windows, Apple, and Linux systems across corporate environments</li>
+        <li>Automated identity and access management across Active Directory and Microsoft 365, with device management via Intune</li>
+        <li>Built internal automation tooling in Python and PowerShell for asset tracking, auditing, and user management</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">Jul 2023 — Jul 2025</div>
+    <div>
+      <h3>System Administrator</h3>
+      <div class="org">The Reynolds and Reynolds Company · Houston, TX</div>
+      <ul>
+        <li>Directed environment deployments, technology refreshes, and system decommissions</li>
+        <li>Automated administration and monitoring with Bash, PowerShell, Ansible, and Python</li>
+        <li>Resolved escalated issues across hosted infrastructure, network products, and databases</li>
+        <li>Ran vulnerability assessments with Tenable, Sophos, and Carbon Black, and implemented remediations</li>
+        <li>Automated Carbon Black removal and SentinelOne deployment across 30+ production Linux servers with Ansible</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">Nov 2020 — Apr 2022</div>
+    <div>
+      <h3>Cloud Support Engineer</h3>
+      <div class="org">Alvaria, Inc. · Brentwood, TN</div>
+      <ul>
+        <li>Supported cloud-hosted solutions in AWS and Azure, including S3, EC2, and Linux environments</li>
+        <li>Monitored systems and networks with Datadog and Sumo Logic, resolving critical issues</li>
+        <li>Debugged applications and hardware across Linux and Windows, maintaining high availability</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">Jun 2019 — Oct 2020</div>
+    <div>
+      <h3>Assistant Manager &amp; Web Developer</h3>
+      <div class="org">Mount Juliet Café · Mount Juliet, TN</div>
+      <ul>
+        <li>Built and supported the café's website and applications with WordPress, JavaScript, CSS, and HTML5</li>
+        <li>Managed daily operations, scheduling, and inventory alongside the store owner</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">Nov 2018 — May 2019</div>
+    <div>
+      <h3>Software Developer</h3>
+      <div class="org">ECPI University</div>
+      <ul>
+        <li>Developed an interactive game with the Tello Drone API, VB, and Node.js</li>
+        <li>Technical lead and founding member of the Drone Club</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">Oct 2017 — Oct 2018</div>
+    <div>
+      <h3>Internal Help Desk — Wells Fargo</h3>
+      <div class="org">Apex Systems · Richmond, VA</div>
+      <ul>
+        <li>Remote application, hardware, and network support for 300,000 users</li>
+        <li>97% first-call resolution — 7 points above team goal</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skillgroup">
+      <div class="k">Automation</div>
+      <ul><li>Python</li><li>Bash / PowerShell</li><li>Ansible</li><li>GitHub Actions</li></ul>
+    </div>
+    <div class="skillgroup">
+      <div class="k">Infrastructure</div>
+      <ul><li>Linux / Windows Server</li><li>ESXi / VMware</li><li>Tailscale / networking</li><li>SQL Server</li></ul>
+    </div>
+    <div class="skillgroup">
+      <div class="k">Observability &amp; Security</div>
+      <ul><li>Datadog / Sumo Logic</li><li>Tenable / Sophos</li><li>Carbon Black</li></ul>
+    </div>
+    <div class="skillgroup">
+      <div class="k">ML &amp; Vision</div>
+      <ul><li>OpenCV</li><li>YOLO / Edge Impulse</li><li>Arduino / embedded</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <a class="btn" href="mailto:jonlukassen@gmail.com">Email me</a>
+    <a class="btn ghost" href="https://github.com/yooshastan">GitHub</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/jonathan-lukassen-3a232396/">LinkedIn</a>
+    <a class="btn ghost" href="/resume.html">Résumé</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:0 24px;width:100%;max-width:920px;margin:0 auto">
+    <span>© 2026 Jon Lukassen</span>
+    <span>ALWAYS LEARNING · ALWAYS BUILDING</span>
+  </div>
+</footer>
+
+</body>
+</html>
